@@ -186,7 +186,7 @@ git clone https://github.com/YOUR_USERNAME/resume-downloader.git
 
 ## 📮 联系方式
 
-- 作者：黄文玥
+- 作者: 小黑
 - Issue：[GitHub Issues](https://github.com/YOUR_USERNAME/resume-downloader/issues)
 
 ---
